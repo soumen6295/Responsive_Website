@@ -1,0 +1,490 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Kaushan+Script&family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Protest+Guerrilla&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    height: 600px;
+    background-image: url(image/Mask\ group.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+header nav{
+    border-radius: 50px;
+}
+header h5{
+    letter-spacing: 8px;
+    font-size: 10px;
+    padding-top: 90px;
+}
+
+header .second{
+    padding-top: 150px;
+    padding: 50px;
+    transform: rotate();
+}
+.hero{
+    background-image: url(image/Rectangle\ 577.png);
+}
+.hero .item1{
+    padding-top: 10px;
+}
+.hero .item2{
+    padding-top: 80px;
+}
+.hero .first{
+    height: 320px;
+    width: 320px;
+    position: absolute;
+}
+.hero .second{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    left: 180px;
+    top: 150px;
+}
+
+.hero h6{
+    font-size: 12px;
+}
+.hero span{
+    font-weight: 900;
+    font-family: "Dancing Script", serif;
+}
+
+
+
+
+.about img{
+    height: 350px;
+    width: 350px;
+}
+.about h6{
+    font-size: 12px;
+}
+.about span{
+    font-weight: 900;
+    font-family: "Dancing Script", serif;
+}
+
+.about .second{ 
+    padding-left: 200px;
+    padding-top: 30px;
+}
+
+.process{
+    background-image: url(image/Rectangle\ 577.png);
+    text-align: center;
+    height: 120px;
+}
+.process span{
+    font-family: "Dancing Script", serif;
+}
+
+
+
+
+
+.our-process{
+    background-image: url(image/Rectangle\ 577.png);
+    text-align: center;
+    padding: 10px;
+    
+}
+.our-process .row-pro{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; 
+}
+.our-process .card{
+    width: 32.1%;
+    text-align: center;
+    border-radius: 15px; 
+    border: 2px solid darkblue;
+}
+
+.our-process .row-pro .box{
+    height: 60px;
+    width: 50px;
+    background-color: blue;
+    justify-content: center;
+    margin: auto;
+    border-radius: 0px 0px 50px 50px;
+    border: 2px solid darkblue;
+}
+
+
+
+
+
+
+
+
+
+
+.clinic h1{
+ font-weight: 400;
+}
+.clinic span{
+    color: rgb(8, 8, 59);
+    font-weight: 600;
+    font-family: "Dancing Script", serif;
+}
+
+.clinic h5{
+    font-size: 12px;
+}
+
+
+
+
+
+.clinic-ads{
+    display: flex;
+    flex-wrap: wrap;
+}
+.clinic-ads .card{
+    width: 30.5%;
+    background-color: rgb(165, 227, 234); 
+    border-radius: 250px 250px 0px 0px;
+}
+.clinic-ads img{
+    height: 100px;
+    width: 100px;
+    justify-content: center;
+    background-color: rgb(39, 39, 202);
+    margin: auto;
+    border-radius: 50%;
+    position: relative;
+    bottom: 50px;
+}
+.clinic-ads h6{
+    font-size: 12px;
+    padding: 20px;
+}
+.clinic-ads h2{
+    font-size: 20px;
+    padding: 20px;
+}
+
+
+.medical{
+    background-image: url(image/madical.png);
+    height: 550px;
+}
+.medical .box1{
+    width: 20%;
+}
+.medical .box2{
+    width: 80%;
+    height: 450px;
+    background-color: white;
+    border-radius: 150px 0px 0px 150px;
+    padding-left: 50px;
+    padding-top: 50px;
+}
+
+.medical h5{
+    font-size: 15px;
+}
+.medical h1{
+    font-size: 25px;
+    font-weight: 400;
+}
+.medical span{
+    font-size: 25px;
+    color: rgb(19, 19, 68);
+    font-weight: 800;
+    font-family: "Dancing Script", serif;
+}
+.medical h3{
+    font-size: 10px;
+    padding-top: 20px;
+}
+.medical h6{
+    font-size: 12px;
+    padding-top: 10px;
+}
+
+.medical .row-doc{
+    width: 250px;
+    height: 100px;
+}
+.medical .row-doc img{
+    height: 50px;
+    width: 50px;
+}
+
+.appoin{
+    background-color: rgb(37, 37, 174);
+    color: white;
+    align-items: center;
+}
+.appoin img{
+    height: 250px;
+    width: 250px;
+}
+.appoin h6{
+    padding-top: 20px;
+  font-size: 12px;
+}
+.appoin h1{
+    padding-top: 10px;
+  font-size: 45px;
+  font-weight: 300;  
+}
+
+.appoin h2{
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.appoin input[type=button]{
+    width: 200px;
+}
+
+footer .last img{
+    height: 50px;
+    width: 50px;
+}
+
+
+@media only screen and (max-width:1050px){
+    .hero .first{
+        height: 250px;
+        width: 250px;
+        position: absolute;
+    }
+    .hero .second{
+        height: 200px;
+        width: 200px;
+        position: relative;
+        left: 120px;
+        top: 100px;
+    }
+    .hero .third{
+        padding-top: 5px;
+    }
+    
+
+    .about img{
+        height: 250px;
+        width: 250px;
+    }
+    .about h6{
+        font-size: 12px;
+    }
+    .about span{
+        font-weight: 900;
+    }
+    .about .second{ 
+        padding-left: 80px;
+    }
+
+    .our-process{
+        background-image: url(image/Rectangle\ 577.png);
+        text-align: center;
+    }
+    .our-process .row-pro{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px; 
+    }
+    .our-process  .card{
+        width: 32.1%;
+        text-align: center;
+        border-radius: 15px;
+    }
+    
+    .our-process .row-pro .box{
+        height: 80px;
+        width: 50px;
+        background-color: blue;
+    }
+
+
+    .clinic-ads .card{
+        width: 46%;
+        background-color: rgb(165, 227, 234); 
+    }
+    .clinic-ads .last{
+        width: 100%;
+        background-color: rgb(165, 227, 234); 
+    }
+
+
+    .medical{
+        background-image: url(image/madical.png);
+        height: 600px;
+    }
+    .medical .box2{
+        width: 80%;
+        height: 500px;
+        background-color: white;
+        border-radius: 150px 0px 0px 150px;
+        padding-left: 50px;
+        padding-top: 50px;
+    }
+}
+@media only screen and (max-width:850px){
+    .hero .first{
+        height: 250px;
+        width: 250px;
+        position: absolute;
+    }
+    .hero .second{
+        height: 200px;
+        width: 200px;
+        position: relative;
+        left: 120px;
+        top: 100px;
+    }
+    .hero .third{
+        padding-top: 5px;
+    }
+    
+
+    .about img{
+        height: 250px;
+        width: 250px;
+    }
+    .about h6{
+        font-size: 12px;
+    }
+    .about span{
+        font-weight: 900;
+    }
+    .about .second{ 
+        padding-left: 80px;
+    }
+
+    .our-process{
+        background-image: url(image/Rectangle\ 577.png);
+        text-align: center;
+    }
+    .our-process .row-pro{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px; 
+    }
+    .our-process  .card{
+        width: 48%;
+        text-align: center;
+        border-radius: 15px;
+        justify-items: center;
+    }
+    .our-process   .last{
+        width: 100%;
+        text-align: center;
+        border-radius: 15px;
+        justify-items: center;
+    }
+    
+    .our-process .row-pro .box{
+        height: 80px;
+        width: 50px;
+        background-color: blue;
+    }
+
+
+    .clinic-ads .card{
+        width: 46%;
+        background-color: rgb(165, 227, 234); 
+    }
+    .clinic-ads .last{
+        width: 100%;
+        background-color: rgb(165, 227, 234); 
+    }
+
+
+    .medical{
+        background-image: url(image/madical.png);
+        height: 600px;
+    }
+    .medical .box2{
+        width: 80%;
+        height: 500px;
+        background-color: white;
+        border-radius: 150px 0px 0px 150px;
+        padding-left: 50px;
+        padding-top: 50px;
+    }
+}
+
+@media only screen and (max-width:600px){
+    
+    .hero .first{
+        height: 200px;
+        width: 200px;
+        position: absolute;
+    }
+    .hero .second{
+        height: 150px;
+        width: 150px;
+        position: relative;
+        left: 120px;
+        top: 100px;
+    }
+    
+
+    .about img{
+        height: 150px;
+        width: 150px;
+    }
+    .about h6{
+        font-size: 12px;
+    }
+    .about span{
+        font-weight: 900;
+    }
+    .about .second{ 
+        padding-left: 80px;
+    }
+
+    .our-process  .card{
+        width: 100%;
+        text-align: center;
+        border-radius: 15px;
+        justify-items: center;
+    }
+    
+    .our-process .row-pro{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px; 
+    }
+    
+    .our-process .row-pro .box{
+        height: 80px;
+        width: 50px;
+        background-color: blue;
+    }
+
+
+    .clinic-ads .card{
+        width: 100%;
+        background-color: rgb(165, 227, 234); 
+    }
+
+
+    .medical{
+        background-image: url(image/madical.png);
+        height: 700px;
+    }
+    .medical .box2{
+        width: 80%;
+        height: 600px;
+        background-color: white;
+        border-radius: 150px 0px 0px 150px;
+        padding-left: 50px;
+        padding-top: 50px;
+    }
+    
+}
